@@ -1,0 +1,11 @@
+# Compiled classes (run.bat / run.sh rebuild these)
+out/
+out-test/
+sources.txt
+
+# Offline-mode data file and logs
+data/
+*.log
+
+# Holds your MySQL password: commit config/db.properties.example instead
+config/db.properties
